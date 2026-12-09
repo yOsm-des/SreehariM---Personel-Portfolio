@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sreehari M — CS Student, AI Automation Developer &amp; Researcher</title>
+  <meta
+    name="description"
+    content="Portfolio of Sreehari M — HS CS stream graduate and AI automation developer focused on Computer Science, AI Safety Research, and Cybersecurity."
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        var theme = saved || 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Sreehari M Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Sreehari M<span class="brand-accent">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#connect" class="nav-link">Connect</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Small Oval-Shaped Light/Dark Theme Toggle -->
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Switch between light and dark theme"
+          title="Toggle light / dark theme"
+        >
+          <span class="toggle-icon toggle-icon--sun" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="toggle-icon toggle-icon--moon" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="toggle-thumb" aria-hidden="true"></span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span>HS CS Graduate · AI Automation Developer</span>
+          </div>
+
+          <h1 class="hero-title">
+            Engineering reliable <span class="highlight">AI automation</span> with a focus on safety &amp; security.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Sreehari M</strong>, a Computer Science stream graduate building intelligent
+            automation systems while exploring <strong>AI Safety Research</strong> and
+            <strong>Cybersecurity</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#connect" class="btn btn-secondary">Connect With Me</a>
+          </div>
+
+          <div class="hero-tags" aria-label="Core Focus Areas">
+            <span class="mono-tag">Computer Science</span>
+            <span class="mono-tag">AI Automation</span>
+            <span class="mono-tag">AI Safety Research</span>
+            <span class="mono-tag">Cybersecurity</span>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Developer Profile Summary">
+          <div class="card-header-bar">
+            <span class="window-dots" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+            <span class="card-filename">sreehari.profile.json</span>
+          </div>
+          <pre class="profile-code"><code>{
+  <span class="code-key">"name"</span>: <span class="code-str">"Sreehari M"</span>,
+  <span class="code-key">"education"</span>: <span class="code-str">"HS Graduate (CS Stream)"</span>,
+  <span class="code-key">"role"</span>: <span class="code-str">"AI Automation Developer"</span>,
+  <span class="code-key">"interests"</span>: [
+    <span class="code-str">"Computer Science"</span>,
+    <span class="code-str">"AI Safety Research"</span>,
+    <span class="code-str">"Cybersecurity"</span>
+  ],
+  <span class="code-key">"mindset"</span>: <span class="code-str">"Build fast. Verify safely."</span>
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / ABOUT ME</span>
+          <h2 class="section-title">Bridging practical automation with foundational security.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p>
+              As a high school graduate from the <strong>Computer Science stream</strong>, I developed
+              a strong foundation in algorithms, systems thinking, and software engineering early on.
+              I channel that curiosity into building practical <strong>AI automation workflows</strong>
+              that turn complex, repetitive processes into resilient pipelines.
+            </p>
+            <p>
+              Beyond shipping automation tools, I’m deliberately focused on two critical frontiers:
+              <strong>AI Safety Research</strong> and <strong>Cybersecurity</strong>. As autonomous
+              agents gain more capability, understanding how systems fail, how models can be
+              red-teamed, and how to defend automated infrastructure is central to everything I study
+              and build.
+            </p>
+          </div>
+
+          <div class="about-facts">
+            <div class="fact-card reveal">
+              <span class="fact-label">Academic Background</span>
+              <strong class="fact-value">HS Graduate · CS Stream</strong>
+              <p class="fact-desc">Grounded in programming fundamentals, data structures, and logic.</p>
+            </div>
+            <div class="fact-card reveal">
+              <span class="fact-label">Core Craft</span>
+              <strong class="fact-value">AI Automation Developer</strong>
+              <p class="fact-desc">Designing LLM agents, API orchestrations, and Python workflows.</p>
+            </div>
+            <div class="fact-card reveal">
+              <span class="fact-label">Research Direction</span>
+              <strong class="fact-value">AI Safety &amp; Cybersecurity</strong>
+              <p class="fact-desc">Investigating alignment, prompt-injection defense, and threat modeling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / SKILLS &amp; STACK</span>
+          <h2 class="section-title">Technical capabilities across automation, CS, and security.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-badge">01</span>
+              <h3>AI &amp; Automation</h3>
+            </div>
+            <p class="skill-desc">
+              Building reliable agentic workflows, structured LLM pipelines, and end-to-end API automations.
+            </p>
+            <ul class="pill-list">
+              <li>Python Automation</li>
+              <li>LLM Orchestration</li>
+              <li>Agentic Workflows</li>
+              <li>Prompt Engineering</li>
+              <li>REST APIs &amp; Webhooks</li>
+              <li>n8n / Workflow Engines</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-badge">02</span>
+              <h3>Computer Science</h3>
+            </div>
+            <p class="skill-desc">
+              Strong CS stream fundamentals focused on clean architecture, algorithms, and web technologies.
+            </p>
+            <ul class="pill-list">
+              <li>Python</li>
+              <li>JavaScript (ES6+)</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>Data Structures &amp; Algorithms</li>
+              <li>SQL &amp; Databases</li>
+              <li>Git &amp; Linux CLI</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-badge">03</span>
+              <h3>AI Safety &amp; Cybersecurity</h3>
+            </div>
+            <p class="skill-desc">
+              Applying defensive security principles and adversarial thinking to modern AI and software systems.
+            </p>
+            <ul class="pill-list">
+              <li>Prompt Injection Defense</li>
+              <li>LLM Red-Teaming</li>
+              <li>Threat Modeling</li>
+              <li>Network Security Basics</li>
+              <li>OWASP Top 10</li>
+              <li>Alignment Evaluation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / SELECTED PROJECTS</span>
+          <h2 class="section-title">Systems built for automation, speed, and safety.</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-type">AI Automation</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">Autonomous Triage &amp; Workflow Router</h3>
+            <p class="project-desc">
+              A Python-based multi-step automation pipeline that classifies incoming requests,
+              validates structured JSON outputs, and routes actions across webhooks with fallback guards.
+            </p>
+            <div class="project-stack">
+              <span>Python</span>
+              <span>LLM APIs</span>
+              <span>FastAPI</span>
+              <span>Webhooks</span>
+            </div>
+            <div class="project-links">
+              <a href="#connect" class="text-link">Request Demo &rarr;</a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="text-link">Source &nearr;</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-type">AI Safety &amp; Security</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3 class="project-title">PromptGuard — Injection Sanitizer</h3>
+            <p class="project-desc">
+              Lightweight middleware prototype that inspects untrusted external text before it reaches
+              agent tool-calls, flagging indirect prompt injection patterns and policy violations.
+            </p>
+            <div class="project-stack">
+              <span>Python</span>
+              <span>Regex &amp; Heuristics</span>
+              <span>Eval Harness</span>
+            </div>
+            <div class="project-links">
+              <a href="#research" class="text-link">Read Notes &rarr;</a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="text-link">Source &nearr;</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-type">Cybersecurity</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3 class="project-title">SecLog — Automated Anomaly Watcher</h3>
+            <p class="project-desc">
+              CLI utility that parses system and authentication logs, summarizes suspicious IP bursts,
+              and generates concise incident briefs for rapid triage.
+            </p>
+            <div class="project-stack">
+              <span>Python</span>
+              <span>Linux</span>
+              <span>CLI</span>
+              <span>Log Analysis</span>
+            </div>
+            <div class="project-links">
+              <a href="#connect" class="text-link">Details &rarr;</a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="text-link">Source &nearr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / RESEARCH &amp; INQUIRY</span>
+          <h2 class="section-title">Deliberate exploration in AI Safety &amp; Cybersecurity.</h2>
+        </div>
+
+        <div class="research-list">
+          <article class="research-card reveal">
+            <div class="research-meta">
+              <span class="research-status">AI Safety Research · Exploring</span>
+              <span class="research-id">NOTE-01</span>
+            </div>
+            <h3 class="research-title">Tool-Use Boundaries &amp; Least-Privilege Agency</h3>
+            <p class="research-desc">
+              Investigating how autonomous AI workflows can be constrained with deterministic permission
+              gates, sandboxing, and human-in-the-loop checkpoints to prevent unintended side effects.
+            </p>
+          </article>
+
+          <article class="research-card reveal">
+            <div class="research-meta">
+              <span class="research-status">Cybersecurity · Working Note</span>
+              <span class="research-id">NOTE-02</span>
+            </div>
+            <h3 class="research-title">Defending Automated Pipelines Against Indirect Prompt Injection</h3>
+            <p class="research-desc">
+              Studying attack surfaces where external web or document data hijacks downstream LLM
+              automation steps, and benchmarking input-isolation patterns.
+            </p>
+          </article>
+
+          <article class="research-card reveal">
+            <div class="research-meta">
+              <span class="research-status">CS &amp; Security · Study Track</span>
+              <span class="research-id">NOTE-03</span>
+            </div>
+            <h3 class="research-title">Adversarial Robustness &amp; Red-Teaming Playbooks</h3>
+            <p class="research-desc">
+              Documenting reproducible red-team test cases for evaluating model refusal consistency,
+              data leakage risks, and failure modes in production automations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect With Me Section -->
+    <section class="section" id="connect">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 / CONNECT WITH ME</span>
+          <h2 class="section-title">Let’s build, research, or collaborate.</h2>
+        </div>
+
+        <div class="connect-grid">
+          <div class="connect-info reveal">
+            <p class="connect-lead">
+              Open to collaborating on <strong>AI automation systems</strong>, <strong>CS projects</strong>,
+              and <strong>AI safety or cybersecurity research</strong>. Feel free to reach out directly.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-copy-row">
+                  <a href="mailto:sreehari.m@example.com" class="contact-value" id="email-text">sreehari.m@example.com</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="social-row">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub &nearr;</a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn &nearr;</a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-pill">X / Twitter &nearr;</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="connect-form reveal" id="connect-form" novalidate>
+            <div class="form-group">
+              <label for="sender-name">Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@domain.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about your project, research, or idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Sreehari M. Crafted with clarity &amp; security in mind.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Transparent Pop-Up: Pantone Cloud Dancer Color of the Year 2026 -->
+  <aside
+    class="cloud-dancer-popup"
+    id="cloud-dancer-popup"
+    role="note"
+    aria-label="Color of the Year 2026 notice"
+  >
+    <span class="swatch" aria-hidden="true" title="Pantone 11-4201 Cloud Dancer (#F0EEE9)"></span>
+    <div class="popup-copy">
+      <span class="popup-title">Cloud Dancer · 11-4201</span>
+      <span class="popup-subtitle">Pantone Color of the Year 2026 Winner (Lighter Canvas)</span>
+    </div>
+    <button
+      type="button"
+      class="popup-close"
+      id="popup-close"
+      aria-label="Dismiss Color of the Year notice"
+      title="Dismiss"
+    >
+      &times;
+    </button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
